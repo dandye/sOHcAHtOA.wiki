@@ -20,15 +20,13 @@ Two pis divided by 4 is half of a pi.
 >>> math.pi/4.
 0.7853981633974483
 ```
+| Radians         | Degrees         |
+| --------------- |:---------------:|
+| ![][rad45]      | ![][deg45]      |
 
 
-[1] https://www.mathsisfun.com/sine-cosine-tangent.html
-Sine, Cosine and Tangent
-
-Reference-style: 
-![alt text][logo]
 
 [radians]: https://cloud.githubusercontent.com/assets/121151/6767085/f8dc11c6-cff6-11e4-835b-74ed5253bbd3.png
 [degrees]: https://cloud.githubusercontent.com/assets/121151/6767133/b5d86bde-cff8-11e4-9afe-67391c566a14.png
-
-[degrees45]: https://cloud.githubusercontent.com/assets/121151/6767127/8a2ffc54-cff8-11e4-8724-535b5bcabfcd.png
+[deg45]: https://cloud.githubusercontent.com/assets/121151/6767127/8a2ffc54-cff8-11e4-8724-535b5bcabfcd.png
+[rad45]: https://cloud.githubusercontent.com/assets/121151/6767145/180057ae-cff9-11e4-97de-591e2598c2e4.png

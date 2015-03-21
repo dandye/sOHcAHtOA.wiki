@@ -13,6 +13,14 @@ We know that there are "two pis" to travel the complete distance around the [[Un
 Let's half that again: 360 == 180 + 180 == 180 * 2 == 90 + 90 + 90 + 90 == 90 * 4
 
 Two pis divided by 4 is half of a pi.
+```
+>>> import math
+>>> math.pi
+3.141592653589793
+>>> math.pi/4.
+0.7853981633974483
+```
+
 
 [1] https://www.mathsisfun.com/sine-cosine-tangent.html
 Sine, Cosine and Tangent

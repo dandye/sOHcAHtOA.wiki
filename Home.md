@@ -31,3 +31,6 @@ There are two "bookends" in Quandrant I with nice and round numbers. These are t
 ![image](https://cloud.githubusercontent.com/assets/121151/6766957/f28accae-cff1-11e4-9ebe-4059f19f032d.png)
 
 ![image](https://cloud.githubusercontent.com/assets/121151/6766959/0ab0984a-cff2-11e4-940e-3e12d2c17992.png)
+
+[x0y1]: https://cloud.githubusercontent.com/assets/121151/6766966/4c99ecde-cff2-11e4-826a-96cbe8f5c950.png
+[x1y0]: https://cloud.githubusercontent.com/assets/121151/6766991/53f01dcc-cff3-11e4-94f3-675ce51a83c9.png

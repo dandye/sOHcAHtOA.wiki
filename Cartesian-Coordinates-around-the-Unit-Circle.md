@@ -4,6 +4,15 @@ These X and Y coordinates around the Unit Circle look pretty intimidating at fir
 
 The trick to them is finding the pattern and then repeating that pattern around the circle.  Let's pick off the easy ones first.  We'll first find the pattern in [[Quadrant I]], since it is the easiest one.  The values of X and Y are nice and round at the two extremes of Quadrant I]] where x=1 & y=0 OR x=0 & y=1: 
 
+| x=0 and y=1   | x=1 and y=0   |
+| ------------- |:-------------:|
+| ![][x0y1]     | ![][x1y0]     |
+
+
+
+
+[x0y1]: https://cloud.githubusercontent.com/assets/121151/6766966/4c99ecde-cff2-11e4-826a-96cbe8f5c950.png
+[x1y0]: https://cloud.githubusercontent.com/assets/121151/6766991/53f01dcc-cff3-11e4-94f3-675ce51a83c9.png
 
 Look at the places where the values of X and Y are "nice and round" one half (.500):
 

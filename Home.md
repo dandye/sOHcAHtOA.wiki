@@ -15,7 +15,7 @@ Let's look at another nice and round example: the [[equilateral right triangle]]
 
 A couple of other interesting properties:
  1. This is the point where the Opposite + the Adjacent is largest
- 2. This upper right quadrant ([[Quandant I]]) of the circle is where both x and y are positive. Remember this?
+ 2. This upper right [[Quadrant]] (Quandrant I) of the circle is where both x and y are positive. Remember this?
 
 ![image](https://cloud.githubusercontent.com/assets/121151/6766998/d69b4b48-cff3-11e4-93e9-acdc88b3ca98.png)
 

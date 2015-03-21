@@ -21,4 +21,6 @@ Reference-style:
 ![alt text][logo]
 
 [radians]: https://cloud.githubusercontent.com/assets/121151/6767085/f8dc11c6-cff6-11e4-835b-74ed5253bbd3.png
-[degrees]: https://cloud.githubusercontent.com/assets/121151/6767127/8a2ffc54-cff8-11e4-8724-535b5bcabfcd.png
+[degrees]: https://cloud.githubusercontent.com/assets/121151/6767133/b5d86bde-cff8-11e4-9afe-67391c566a14.png
+
+[degrees45]: https://cloud.githubusercontent.com/assets/121151/6767127/8a2ffc54-cff8-11e4-8724-535b5bcabfcd.png

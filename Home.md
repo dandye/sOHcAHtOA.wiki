@@ -15,12 +15,13 @@ Let's look at another nice and round example: the [[equilateral right triangle]]
 
 A couple of other interesting properties:
  1. This is the point where the Opposite + the Adjacent is largest
- 2. This upper right quadrant (I) of the circle is where both x and y are positive. Remember this?
+ 2. This upper right quadrant ([[Quandant I]]) of the circle is where both x and y are positive. Remember this?
 
 ![image](https://cloud.githubusercontent.com/assets/121151/6766998/d69b4b48-cff3-11e4-93e9-acdc88b3ca98.png)
 
-
-In the next nice and round example, the length of x (blue) is zero.
+There are two "bookends" in Quandrant I with nice and round numbers. These are the extremes where:
+ - x=0 & y=1 OR
+ - y=0 & x=1 
 
 ![image](https://cloud.githubusercontent.com/assets/121151/6766966/4c99ecde-cff2-11e4-826a-96cbe8f5c950.png)
 ![image](https://cloud.githubusercontent.com/assets/121151/6766991/53f01dcc-cff3-11e4-94f3-675ce51a83c9.png)

@@ -1,5 +1,9 @@
-![][deg30] ![][deg60]
+These X and Y coordinates around the Unit Circle look pretty intimidating at first:
 
+![image](https://cloud.githubusercontent.com/assets/121151/6767233/8b93a8f4-cffb-11e4-9605-493fdfd3cb97.png)
+
+
+![][deg30] ![][deg60]
 
 [deg30]: https://cloud.githubusercontent.com/assets/121151/6767177/dcedb138-cff9-11e4-9b23-c810723bb486.png
 [deg60]: https://cloud.githubusercontent.com/assets/121151/6767183/0c88f0e2-cffa-11e4-8fe7-3f3d130a7978.png

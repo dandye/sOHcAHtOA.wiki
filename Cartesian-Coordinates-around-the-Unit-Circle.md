@@ -73,7 +73,7 @@ Since the pattern was counting sqrt(n)/2 up to 90°, doesn't it make sense for i
 
 ![][yqIaII]
 
-Finally, you need another "checksum" as you repeat that same pattern in all of the other quadrants.  Sketch a quick [[Quad Diagram]] on your scratch paper to make it easy to see and remember that the top half (Quadrants I and II) is where y is positive, and the right half (Quadrants I and IV) is where x is positive.  Check your signs and increasing decreasing square roots to be sure that the x's and y's are increasing and decreasing where they should be and that the positive and negative signs are correct all the way around.  
+Finally, you need another "checksum" as you repeat that same pattern in all of the other quadrants.  Sketch a quick "Quad Diagram" (examples: [[Quadrants]]) on your scratch paper to make it easy to see and remember that the top half (Quadrants I and II) is where y is positive, and the right half (Quadrants I and IV) is where x is positive.  Check your signs and increasing decreasing square roots to be sure that the x's and y's are increasing and decreasing where they should be and that the positive and negative signs are correct all the way around.  
 
 I hope all of those intimidating square roots suddenly make sense!
 

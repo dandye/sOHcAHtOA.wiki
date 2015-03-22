@@ -22,14 +22,20 @@ A couple of other interesting properties:
 
 ![image](https://cloud.githubusercontent.com/assets/121151/6766998/d69b4b48-cff3-11e4-93e9-acdc88b3ca98.png)
 
-There are two "bookends" in Quandrant I with nice and round numbers. These are the extremes where:
+The two "extremes" in Quandrant I, also have nice and round numbers. At these two extremes:
  - x=0 & y=1 OR
  - y=0 & x=1 
+
+Notice that these two sisters are "reflections" of one another around the 45° axis:
 
 ![image](https://cloud.githubusercontent.com/assets/121151/6766966/4c99ecde-cff2-11e4-826a-96cbe8f5c950.png)
 ![image](https://cloud.githubusercontent.com/assets/121151/6766991/53f01dcc-cff3-11e4-94f3-675ce51a83c9.png)
 
+Likewise, 45° has a sister reflected on the 90° axis at 135° (90°+45°):
+
 ![image](https://cloud.githubusercontent.com/assets/121151/6766950/9af9439e-cff1-11e4-84bd-99239f2e1488.png)
+
+Note the differences in sign (+/-) and remember to sanity check those signs against your knowledge of the Quadrants.
 
 ![image](https://cloud.githubusercontent.com/assets/121151/6766957/f28accae-cff1-11e4-9ebe-4059f19f032d.png)
 

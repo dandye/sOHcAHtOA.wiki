@@ -1,3 +1,6 @@
+Check out this Khan Academy video:
+- https://www.khanacademy.org/math/trigonometry/unit-circle-trig-func
+
 ##sOHcAHtOA##
 
  - [[sine]] = Opposite / Hypotenuse (sOH)

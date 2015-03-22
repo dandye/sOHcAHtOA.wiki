@@ -1,3 +1,5 @@
+Please use the interactive widget on the [Math Is Fun Sine, Cosine and Tangent](https://www.mathsisfun.com/sine-cosine-tangent.html) page with this tutorial.
+
 These X and Y coordinates around the Unit Circle look pretty intimidating at first:
 
 ![][xylabels]

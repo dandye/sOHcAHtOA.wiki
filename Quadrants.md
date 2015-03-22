@@ -1,3 +1,5 @@
+Please use the interactive widget on the [Math Is Fun Sine, Cosine and Tangent](https://www.mathsisfun.com/sine-cosine-tangent.html) page with this tutorial.
+
 What are the properties of X and Y in each quadrant?
 
 ![image](https://cloud.githubusercontent.com/assets/121151/6766998/d69b4b48-cff3-11e4-93e9-acdc88b3ca98.png)
